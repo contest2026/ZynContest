@@ -1,59 +1,461 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Termes et conditions - ZYN 10K Followers Contest</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-:root {
-    --ink: #111;
-    --pink: #d52a91;
-    --red: #ed1b24;
-    --blue: #2287bd;
-    --paper: #fff;
-    --line: #777;
-}
+  <meta
+    name="description"
+    content="Termes et conditions du concours ZYN - 10K Followers 2026."
+  >
 
-* {
-    box-sizing: border-box;
-}
+  <title>Termes et conditions - ZYN 10K Followers 2026</title>
 
-html {
-    scroll-behavior: smooth;
-}
+  <style>
+    :root {
+      --navy: #082638;
+      --cyan: #00a6c8;
+      --pink: #cf176e;
+      --ink: #17212b;
+      --muted: #66727f;
+      --line: #dce3e8;
+      --background: #f4f7f8;
+      --paper: #ffffff;
+      --warning: #fff5d8;
+      --maximum-width: 960px;
+    }
 
-body {
-    margin: 0;
-    background: #ececec;
-    color: var(--ink);
-    font-family: "Times New Roman", Times, serif;
-    line-height: 1.28;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-.toolbar {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    padding: 10px;
-    background: rgba(25, 25, 25, 0.94);
-    font-family: Arial, sans-serif;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-.toolbar a,
-.toolbar button {
-    border: 1px solid #fff;
-    background: #fff;
-    color: #111;
-    padding: 8px 13px;
-    border-radius: 4px;
-    text-decoration: none;
-    font-weight: 700;
-    cursor: pointer;
-}
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
 
-.document {
-    padding: 24px 12px;
+    a {
+      color: #006d87;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #111111;
+      outline-offset: 3px;
+    }
+
+    header {
+      padding: 58px 20px 46px;
+      color: #ffffff;
+      background:
+        linear-gradient(
+          135deg,
+          #061d2b,
+          #064657 68%,
+          #80104f
+        );
+    }
+
+    .wrapper {
+      width: min(100%, var(--maximum-width));
+      margin: auto;
+    }
+
+    .company-name {
+      color: #91e4f2;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0.4rem 0 0.8rem;
+      font-size: clamp(2rem, 6vw, 4rem);
+      line-height: 1.04;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: #d9edf1;
+      font-size: 1.15rem;
+    }
+
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 22px;
+    }
+
+    .metadata-item {
+      padding: 6px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .print-button {
+      float: right;
+      padding: 10px 14px;
+      border: 0;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #102835;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    main {
+      padding: 26px 20px 60px;
+    }
+
+    .notice,
+    .table-of-contents,
+    .legal-document {
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: var(--paper);
+      box-shadow: 0 10px 30px rgba(8, 38, 56, 0.06);
+    }
+
+    .notice {
+      margin-bottom: 18px;
+      padding: 17px 21px;
+      border-color: #ecd390;
+      background: var(--warning);
+      color: #735000;
+    }
+
+    .notice strong {
+      display: block;
+    }
+
+    .table-of-contents {
+      margin-bottom: 18px;
+      padding: 22px;
+    }
+
+    .table-of-contents h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+    }
+
+    .table-of-contents ol {
+      margin: 0;
+      padding-left: 22px;
+      columns: 2;
+      column-gap: 34px;
+    }
+
+    .table-of-contents li {
+      margin: 4px 0;
+      break-inside: avoid;
+    }
+
+    .table-of-contents a {
+      text-decoration: none;
+    }
+
+    .table-of-contents a:hover {
+      text-decoration: underline;
+    }
+
+    .legal-document {
+      padding: clamp(24px, 5vw, 56px);
+    }
+
+    section {
+      scroll-margin-top: 16px;
+    }
+
+    h2 {
+      margin: 2.2rem 0 0.8rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      font-size: 1.32rem;
+      line-height: 1.3;
+    }
+
+    section:first-child h2 {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    h3 {
+      margin: 1.3rem 0 0.4rem;
+      font-size: 1.06rem;
+    }
+
+    p {
+      margin: 0.65rem 0;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    .prizes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .prize {
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: #fbfcfd;
+    }
+
+    .prize strong {
+      display: block;
+      color: #044759;
+    }
+
+    .to-complete {
+      padding: 1px 5px;
+      border: 1px dashed var(--pink);
+      border-radius: 5px;
+      background: #fff0f7;
+      color: #8b0b4d;
+      font-weight: 700;
+    }
+
+    .signature {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .legal-note {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      padding: 0 20px 35px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding-top: 38px;
+      }
+
+      .print-button {
+        float: none;
+        margin-bottom: 20px;
+      }
+
+      .table-of-contents ol {
+        columns: 1;
+      }
+
+      .prizes {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 11pt;
+      }
+
+      header {
+        padding: 0 0 18px;
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .company-name,
+      .metadata,
+      .print-button,
+      .notice,
+      .table-of-contents,
+      footer {
+        display: none;
+      }
+
+      .subtitle {
+        color: #333333;
+      }
+
+      .legal-document {
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .wrapper {
+        max-width: none;
+      }
+
+      h2 {
+        break-after: avoid;
+      }
+
+      .prize {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrapper">
+      <button
+        class="print-button"
+        type="button"
+        onclick="window.print()"
+      >
+        Imprimer / PDF
+      </button>
+
+      <div class="company-name">
+        Philip Morris Maghreb SARL
+      </div>
+
+      <h1>Termes et conditions</h1>
+
+      <p class="subtitle">
+        « ZYN - 10K Followers social media contest »
+      </p>
+
+      <div class="metadata">
+        <span class="metadata-item">
+          27 novembre - 27 décembre 2026
+        </span>
+
+        <span class="metadata-item">
+          Maroc
+        </span>
+
+        <span class="metadata-item">
+          Adultes uniquement
+        </span>
+
+        <span class="metadata-item">
+          Sans obligation d'achat
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <aside class="notice">
+      <strong>Informations à compléter avant publication</strong>
+
+      Les éléments en rose proviennent des mentions « préciser » du
+      document et doivent être validés avant la mise en ligne.
+    </aside>
+
+    <nav class="table-of-contents" aria-label="Sommaire">
+      <h2>Sommaire</h2>
+
+      <ol>
+        <li>
+          <a href="#article-1">Description et cadre juridique</a>
+        </li>
+
+        <li>
+          <a href="#article-2">Conditions et organisation</a>
+        </li>
+
+        <li>
+          <a href="#article-3">Durée</a>
+        </li>
+
+        <li>
+          <a href="#article-4">Éligibilité</a>
+        </li>
+
+        <li>
+          <a href="#article-5">Attribution des lots</a>
+        </li>
+
+        <li>
+          <a href="#article-6">Conditions générales</a>
+        </li>
+
+        <li>
+          <a href="#article-7">Données personnelles</a>
+        </li>
+
+        <li>
+          <a href="#article-8">Responsabilité</a>
+        </li>
+
+        <li>
+          <a href="#article-9">Cadre juridique</a>
+        </li>
+
+        <li>
+          <a href="#article-10">Dépôt et consultation</a>
+        </li>
+
+        <li>
+          <a href="#article-11">Acceptation</a>
+        </li>
+
+        <li>
+          <a href="#article-12">Contestations</a>
+        </li>
+
+        <li>
+          <a href="#article-13">Élection de domicile</a>
+        </li>
+      </ol>
+    </nav>
+
+    <article class="legal-document">
+      <section>
+        <p>
+          <strong>PHILIP MORRIS MAGHREB SARL</strong>, au capital
+          d'un million de dirhams (1 000 000 DHS), ayant son siège
+          social à Casablanca Business Towers, Tour Anfa Park,
+          18e étage, Avenue Main Street, Casablanca Finance City,
+          Casablanca, immatriculée au Registre du Commerce de
+          Casablanca sous le numéro 203913, inscrite sous
+          l'identifiant fiscal 1112097 et ICE 000029676000065,
+          dûment représentée par Madame Lamya Nassoh et Monsieur
+          Taylan Suer, agissant en qualité de co-gérants
+          (la « Société Organisatrice du jeu » ou « PMM »).
+        </p>
+      </section>
+
+      <section id="article-1">
+        <h2>
+          Article 1 - Description et cadre juridique de l'Activation
+        </h2>
+
+        <p>
+          Dans le cadre d'une de ses campagnes de communication,
+          PMM organise un jeu à caractère ludique
+          (l'« Activation »), ayant pour objet de créer une
+          interaction avec les consommateurs et visant à souligner
+          les principales caractéristiques de sa marque ZYN.
+          La mise en œuvre opérationnelle et l'animation de
+          l'Activation sont assurées par l'agence Extrême,
+          agissant pour le compte de PMM.
+        </p>
+
+        <p>
+          Cette Activation est soumise aux lois et règlements en
+          vigueur au Maroc, notamment au Dahir des obligations et
+          des contrats du 12 août 1913, à la loi n° 31-08
