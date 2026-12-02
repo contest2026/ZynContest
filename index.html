@@ -1,241 +1,59 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enhanced Table with Sorting and Dropdowns</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f9f9f9;
-        }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termes et conditions - ZYN 10K Followers Contest</title>
 
-        .container {
-            margin: 20px auto;
-            padding: 20px;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            max-width: 1200px;
-        }
+<style>
+:root {
+    --ink: #111;
+    --pink: #d52a91;
+    --red: #ed1b24;
+    --blue: #2287bd;
+    --paper: #fff;
+    --line: #777;
+}
 
-        h1 {
-            text-align: center;
-            margin-bottom: 20px;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 10px;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        table thead {
-            background: #007BFF;
-            color: #fff;
-        }
+body {
+    margin: 0;
+    background: #ececec;
+    color: var(--ink);
+    font-family: "Times New Roman", Times, serif;
+    line-height: 1.28;
+}
 
-        table th, table td {
-            text-align: left;
-            padding: 10px;
-            border: 1px solid #ddd;
-        }
+.toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px;
+    background: rgba(25, 25, 25, 0.94);
+    font-family: Arial, sans-serif;
+}
 
-        table th {
-            position: relative;
-        }
+.toolbar a,
+.toolbar button {
+    border: 1px solid #fff;
+    background: #fff;
+    color: #111;
+    padding: 8px 13px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+}
 
-        .header-dropdown, .header-input {
-            width: 100%;
-            font-size: 14px;
-            padding: 5px;
-            border-radius: 4px;
-        }
-
-        .sort-buttons {
-            display: flex;
-            flex-direction: column;
-            position: absolute;
-            right: 10px;
-            top: 50%;
-            transform: translateY(-50%);
-            font-size: 10px;
-        }
-
-        .sort-buttons button {
-            background: transparent;
-            border: none;
-            color: #fff;
-            cursor: pointer;
-        }
-
-        tbody tr:nth-child(even) {
-            background: #f4f4f4;
-        }
-
-        tbody tr:hover {
-            background: #eaeaea;
-        }
-
-        .editable {
-            background: #ffffe0; /* Light yellow to indicate editable */
-            border: 1px dashed #aaa; /* Dotted border to show editability */
-            cursor: text;
-        }
-
-        .editable:focus {
-            outline: none;
-            background: #fff7bb;
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>Enhanced Table</h1>
-        <table>
-            <thead>
-                <tr>
-                    <th>
-                        Date
-                        <div class="sort-buttons">
-                            <button class="sort-up">▲</button>
-                            <button class="sort-down">▼</button>
-                        </div>
-                    </th>
-                    <th>
-                        City
-                        <select class="header-dropdown">
-                            <option value="">All</option>
-                            <option value="city1">City 1</option>
-                            <option value="city2">City 2</option>
-                            <option value="city3">City 3</option>
-                        </select>
-                    </th>
-                    <th>
-                        ID
-                        <input type="text" id="search-id" placeholder="Search ID" class="header-input">
-                    </th>
-                    <th>
-                        Type
-                        <select class="header-dropdown">
-                            <option value="">All</option>
-                            <option value="type1">Type A</option>
-                            <option value="type2">Type B</option>
-                            <option value="type3">Type C</option>
-                        </select>
-                    </th>
-                    <th>Opened At</th>
-                    <th>Called At</th>
-                    <th>
-                        Status
-                        <select class="header-dropdown">
-                            <option value="">All</option>
-                            <option value="in_progress">In Progress</option>
-                            <option value="resolved">Resolved</option>
-                            <option value="pending">Pending</option>
-                        </select>
-                    </th>
-                    <th>
-                        DCE2
-                        <select class="header-dropdown">
-                            <option value="">All</option>
-                            <option value="dce1">Acheté</option>
-                            <option value="dce2">Livré</option>
-                            <option value="dce3">Essai guidé effectué</option>
-                        </select>
-                    </th>
-                    <th>RDV Time</th>
-                    <th>Comment</th>
-                    <th>
-                        Agency
-                        <select class="header-dropdown">
-                            <option value="">All</option>
-                            <option value="agency1">Agency 1</option>
-                            <option value="agency2">Agency 2</option>
-                            <option value="agency3">Agency 3</option>
-                        </select>
-                    </th>
-                    <th>
-                        Source
-                        <select class="header-dropdown">
-                            <option value="">All</option>
-                            <option value="source1">Source 1</option>
-                            <option value="source2">Source 2</option>
-                            <option value="source3">Source 3</option>
-                        </select>
-                    </th>
-                </tr>
-            </thead>
-            <tbody>
-                <!-- Dummy rows -->
-                <tr data-id="1" data-phone="0626063021">
-                    <td>2025-01-08</td>
-                    <td>City 2</td>
-                    <td>1</td>
-                    <td>Type B</td>
-                    <td>10:00</td>
-                    <td>10:15</td>
-                    <td class="editable" contenteditable="true">In Progress</td>
-                    <td>Livré</td>
-                    <td>11:00</td>
-                    <td>Sample Comment</td>
-                    <td>Agency 2</td>
-                    <td>Source 2</td>
-                </tr>
-                <tr data-id="2" data-phone="0678078078">
-                    <td>2025-01-09</td>
-                    <td>City 2</td>
-                    <td>2</td>
-                    <td>Type B</td>
-                    <td>11:00</td>
-                    <td>11:30</td>
-                    <td class="editable" contenteditable="true">Resolved</td>
-                    <td>Acheté</td>
-                    <td>12:00</td>
-                    <td>Another Comment</td>
-                    <td>Agency 1</td>
-                    <td>Source 3</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const tbody = document.querySelector("tbody");
-
-            // Sorting functionality for date column
-            const sortUpButton = document.querySelector(".sort-up");
-            const sortDownButton = document.querySelector(".sort-down");
-
-            sortUpButton.addEventListener("click", () => sortTable(true));
-            sortDownButton.addEventListener("click", () => sortTable(false));
-
-            function sortTable(ascending) {
-                const rows = Array.from(tbody.querySelectorAll("tr"));
-                rows.sort((a, b) => {
-                    const dateA = new Date(a.cells[0].textContent.trim());
-                    const dateB = new Date(b.cells[0].textContent.trim());
-                    return ascending ? dateA - dateB : dateB - dateA;
-                });
-                rows.forEach(row => tbody.appendChild(row));
-            }
-
-            // Search functionality by phone number
-            const searchInput = document.getElementById("search-id");
-            searchInput.addEventListener("input", () => {
-                const searchValue = searchInput.value.trim();
-                const rows = tbody.querySelectorAll("tr");
-                rows.forEach(row => {
-                    const phone = row.dataset.phone;
-                    if (phone && phone.includes(searchValue)) {
-                        row.style.display = "";
-                    } else {
-                        row.style.display = "none";
-                    }
-                });
-            });
-        });
-    </script>
-</body>
-</html>
+.document {
+    padding: 24px 12px;
